@@ -1,0 +1,106 @@
+
+/* Mengatur tampilan dasar halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f0;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Mengatur judul utama */
+h1 {
+    background-color: #14532d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Mengatur paragraf pembuka */
+p {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Mengatur judul bagian */
+h2 {
+    color: #14532d;
+    border-left: 5px solid #22c55e;
+    padding-left: 10px;
+    margin-top: 30px;
+}
+
+/* Mengatur tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+/* Mengatur bagian header tabel */
+th {
+    background-color: #166534;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Mengatur isi tabel */
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+/* Memberikan warna berbeda pada baris tabel */
+tr:nth-child(even) {
+    background-color: #e8f5e9;
+}
+
+/* Efek ketika mouse diarahkan ke baris tabel */
+tr:hover {
+    background-color: #d1fae5;
+}
+
+/* Mengatur daftar commentator dan analis */
+ul {
+    background-color: white;
+    padding: 20px 40px;
+    border-left: 5px solid #22c55e;
+    border-radius: 5px;
+    line-height: 2;
+}
+
+/* Mengatur tampilan teks di dalam daftar */
+li {
+    color: #333;
+}
+
+/* Mengatur tampilan tabel agar tetap bisa digeser di layar kecil */
+table {
+    overflow-x: auto;
+}
+
+/* Mengatur tampilan halaman pada layar kecil */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
